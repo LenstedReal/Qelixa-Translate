@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">Bağlam Çeviri</string>
+    <string name="app_subtitle">Yapay Zeka &amp; Açık Kaynak Çeviri Stüdyosu</string>
+    <string name="intent_process_text_label">Bağlam Çeviri ile Çevir</string>
+    <string name="intent_send_text_label">Bağlam Çeviri</string>
+
+    <!-- Navigation -->
+    <string name="nav_translate">Çeviri</string>
+    <string name="nav_file_reader">Satır Okuyucu</string>
+    <string name="nav_speech_camera">Ses &amp; Kamera</string>
+    <string name="nav_glossary">Sözlük</string>
+    <string name="nav_history">Geçmiş</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Translate Screen -->
+    <string name="source_language_label">Kaynak Dil</string>
+    <string name="target_language_label">Hedef Dil</string>
+    <string name="swap_languages_cd">Dilleri değiştir</string>
+    <string name="input_text_label">Çevrilecek Metin</string>
+    <string name="input_text_placeholder">Metin yazın, yapıştırın veya başka uygulamadan paylaşın…</string>
+    <string name="translate_button">Bağlam Odaklı Çevir</string>
+    <string name="translating_status">Bağlam ve terimler analiz edilerek çevriliyor…</string>
+    <string name="advanced_context_title">Gelişmiş Bağlam &amp; Üslup Ayarları</string>
+    <string name="mode_translation_only">Yalnızca Çeviri</string>
+    <string name="mode_explain">Açıklamalı &amp; Analizli</string>
+    <string name="domain_label">Konu / Alan</string>
+    <string name="formality_label">Resmiyet Düzeyi</string>
+    <string name="style_label">Özel Üslup</string>
+    <string name="locale_label">Bölgesel Tercih (Locale)</string>
+    <string name="context_label">Önceki Bağlam</string>
+    <string name="custom_instructions_label">Ek Talimatlar</string>
+    <string name="preserve_formatting_label">Paragraf ve biçimlendirmeyi koru</string>
+    <string name="copy_action">Kopyala</string>
+    <string name="share_action">Paylaş</string>
+    <string name="speak_action">Seslendir</string>
+    <string name="stop_speak_action">Durdur</string>
+    <string name="favorite_action">Favorilere Ekle</string>
+    <string name="paste_from_clipboard">Yapıştır</string>
+    <string name="clear_text">Temizle</string>
+    <string name="notes_and_explanation_title">Dilbilimsel Analiz ve Çeviri Notları</string>
+
+    <!-- File Reader Screen -->
+    <string name="file_reader_title">Satır Satır Dosya Okuyucu &amp; Çevirici</string>
+    <string name="file_reader_subtitle">Büyük metin, makale, kod dokümanı veya altyazı dosyalarını bağlamı koruyarak satır satır okuyun ve çevirin.</string>
+    <string name="open_file_button">Dosya Seç (.txt, .md, .srt, .csv)</string>
+    <string name="translate_all_lines">Tümünü Satır Satır Çevir</string>
+    <string name="pause_translation">Duraklat</string>
+    <string name="resume_translation">Devam Et</string>
+    <string name="read_aloud_lines">Satır Satır Sesli Oku</string>
+    <string name="export_translated_file">Çeviriyi Dışa Aktar</string>
+
+    <!-- Speech & Camera Screen -->
+    <string name="speech_camera_title">Sesli Giriş &amp; Kamera OCR</string>
+    <string name="start_voice_input">Mikrofonla Konuş</string>
+    <string name="scan_image_ocr">Fotoğraf / Kamera ile Metin Tara (ML Kit OCR)</string>
+
+    <!-- Glossary Screen -->
+    <string name="glossary_title">Terim Sözlüğü</string>
+    <string name="glossary_subtitle">Eklediğiniz terimler her çeviriye otomatik olarak dahil edilir ve tutarlılık sağlar.</string>
+    <string name="add_glossary_term">Terim Ekle</string>
+    <string name="import_csv">CSV İçe Aktar</string>
+    <string name="export_csv">CSV Dışa Aktar</string>
+
+    <!-- History & Favorites Screen -->
+    <string name="history_title">Çeviri Geçmişi &amp; Favoriler</string>
+    <string name="search_history_hint">Geçmişte veya çevirilerde ara…</string>
+    <string name="clear_all_history">Tüm Geçmişi Sil</string>
+
+    <!-- Settings & Onboarding -->
+    <string name="settings_title">Ayarlar &amp; Gizlilik</string>
+    <string name="privacy_policy_title">Gizlilik Politikası ve Veri Güvenliği</string>
+    <string name="onboarding_accept">Anladım ve Başla</string>
+</resources>

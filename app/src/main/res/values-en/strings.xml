@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">Bağlam Çeviri</string>
+    <string name="app_subtitle">AI &amp; Open-Source Context Translation Studio</string>
+    <string name="intent_process_text_label">Translate with Bağlam Çeviri</string>
+    <string name="intent_send_text_label">Bağlam Çeviri</string>
+
+    <string name="nav_translate">Translate</string>
+    <string name="nav_file_reader">Line Reader</string>
+    <string name="nav_speech_camera">Voice &amp; OCR</string>
+    <string name="nav_glossary">Glossary</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="source_language_label">Source Language</string>
+    <string name="target_language_label">Target Language</string>
+    <string name="swap_languages_cd">Swap languages</string>
+    <string name="input_text_label">Source Text</string>
+    <string name="input_text_placeholder">Type, paste, or share text from another app…</string>
+    <string name="translate_button">Translate in Context</string>
+    <string name="translating_status">Analyzing context &amp; glossary terms…</string>
+    <string name="advanced_context_title">Advanced Context &amp; Style Controls</string>
+    <string name="mode_translation_only">Translation Only</string>
+    <string name="mode_explain">Translate &amp; Explain</string>
+    <string name="domain_label">Domain / Subject</string>
+    <string name="formality_label">Formality Level</string>
+    <string name="style_label">Custom Style</string>
+    <string name="locale_label">Regional Locale</string>
+    <string name="context_label">Prior Context</string>
+    <string name="custom_instructions_label">Custom Instructions</string>
+    <string name="preserve_formatting_label">Preserve paragraph formatting</string>
+    <string name="copy_action">Copy</string>
+    <string name="share_action">Share</string>
+    <string name="speak_action">Listen</string>
+    <string name="stop_speak_action">Stop</string>
+    <string name="favorite_action">Favorite</string>
+    <string name="paste_from_clipboard">Paste</string>
+    <string name="clear_text">Clear</string>
+    <string name="notes_and_explanation_title">Linguistic Notes &amp; Context Breakdown</string>
+
+    <string name="file_reader_title">Line-by-Line File Reader &amp; Translator</string>
+    <string name="file_reader_subtitle">Read and translate articles, subtitles, and documents line by line while preserving sliding-window context.</string>
+    <string name="open_file_button">Open File (.txt, .md, .srt, .csv)</string>
+    <string name="translate_all_lines">Translate Line by Line</string>
+    <string name="pause_translation">Pause</string>
+    <string name="resume_translation">Resume</string>
+    <string name="read_aloud_lines">Read Aloud Line by Line</string>
+    <string name="export_translated_file">Export Translated File</string>
+
+    <string name="speech_camera_title">Voice Input &amp; Camera OCR</string>
+    <string name="start_voice_input">Speak with Microphone</string>
+    <string name="scan_image_ocr">Scan Text from Image (ML Kit OCR)</string>
+
+    <string name="glossary_title">Terminology Glossary</string>
+    <string name="glossary_subtitle">Your glossary terms are automatically injected into every translation for strict terminology consistency.</string>
+    <string name="add_glossary_term">Add Term</string>
+    <string name="import_csv">Import CSV</string>
+    <string name="export_csv">Export CSV</string>
+
+    <string name="history_title">Translation History &amp; Favorites</string>
+    <string name="search_history_hint">Search history or translations…</string>
+    <string name="clear_all_history">Clear All History</string>
+
+    <string name="settings_title">Settings &amp; Privacy</string>
+    <string name="privacy_policy_title">Privacy Policy &amp; Data Safety</string>
+    <string name="onboarding_accept">Accept &amp; Continue</string>
+</resources>

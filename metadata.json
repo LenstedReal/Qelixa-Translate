@@ -1,0 +1,6 @@
+{
+  "name": "Bağlam Çeviri",
+  "description": "Yapay zeka ve açık kaynaklı ücretsiz çeviri motorlarıyla desteklenen, satır satır dosya okuyucu, terim sözlüğü, ses ve kamera OCR özellikli bağlam odaklı çeviri ve yerelleştirme stüdyosu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
